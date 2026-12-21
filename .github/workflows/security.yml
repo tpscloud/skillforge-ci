@@ -27,7 +27,7 @@ jobs:
         with:
           fetch-depth: 0
           persist-credentials: false
-      - uses: actions/setup-go@90ad2b35f69faf97585ad74d28fa006d2739b7af
+      - uses: actions/setup-go@41e2045f44d1441a8cb244d4c0502659aa3d7960
         with:
           go-version-file: go.mod
       - name: Check reachable Go vulnerabilities
